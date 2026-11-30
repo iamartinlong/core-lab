@@ -1,11 +1,12 @@
 # 04 · 交接文档
 
-> 最后更新：2026-11-17 · 交接人：WorkBuddy 智能设计助手
+> 最后更新：2026-11-30 · 交接人：WorkBuddy 智能设计助手
 
 ## 项目一句话
 
 「CORE// 计算机解剖实验室」——单文件交互式网站，拆开一台计算机：7 大部件图鉴、CPU 五层解剖工作台、启动链路协作动画。纯 HTML/CSS/JS，零依赖。
 
+- **线上地址**：https://iamartinlong.github.io/core-lab/
 - **仓库**：https://github.com/iamartinlong/core-lab.git
 - **设计稿**：Ardot fileId `746599557890956`（https://ardot.tencent.com/file/746599557890956）
 - **License**：MIT
@@ -57,12 +58,18 @@ core-lab/
 3. `design-source/` 8 张原图与 `assets/` 内容重复（约 +14MB），是为溯源保留的；图多了再考虑 Git LFS。
 4. `.miora` 画板文件在 GitHub 上只能下载查看，不会渲染预览。
 
+## GitHub Pages 部署（2026-11-30 已上线）
+
+- **地址**：https://iamartinlong.github.io/core-lab/
+- **配置**：Source = `main` 分支根目录（`/`），`build_type: legacy`，根目录 `.nojekyll` 禁用 Jekyll 处理，HTTPS 强制开启。
+- **验证**：首页 HTTP 200（77429B），`assets/*.png` 全部 200 且 MIME 为 `image/png`，构建状态 `built`。
+- **更新方式**：改动合入 `main` 后 Pages 自动重建（通常 1 分钟内生效）。
+
 ## 后续待办建议（按优先级）
 
-1. **GitHub Pages 上线**：仓库 Settings → Pages → 选 `main` 分支根目录，即可直接访问（单文件站最适合）。
-2. **内容扩展**：如新增部件/层，沿用现有数据结构（弹层参数卡 4 条、工作台 5 层 facts），注意保持层级色一致性。
-3. **图片优化**：渲染图单张 1.5~2MB，如加载速度有要求，可出 WebP 版本（`assets/` 替换 + `index.html` 引用同步改）。
-4. **移动端微调**：767 断点以下已零溢出，但工作台五层高亮带在超窄屏的视觉密度可再打磨。
+1. **内容扩展**：如新增部件/层，沿用现有数据结构（弹层参数卡 4 条、工作台 5 层 facts），注意保持层级色一致性。
+2. **图片优化**：渲染图单张 1.5~2MB，如加载速度有要求，可出 WebP 版本（`assets/` 替换 + `index.html` 引用同步改）。
+3. **移动端微调**：767 断点以下已零溢出，但工作台五层高亮带在超窄屏的视觉密度可再打磨。
 
 ## 协作约定
 
